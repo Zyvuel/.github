@@ -1,16 +1,20 @@
 # Zyvuel
 
-**Sites e aplicações web para pequenos negócios de São Paulo.**
+**Sites e aplicações web para pequenos negócios em São Paulo.**
 
-Criamos prévias interativas para que cada empresa possa testar a experiência dos seus clientes antes de contratar.
+Antes de contratar, você recebe uma prévia personalizada e testa no celular o caminho que seu cliente vai percorrer, da escolha do produto ou serviço até a mensagem de contato.
 
-## Projetos demonstrativos
+[Fale com a Zyvuel no LinkedIn](https://www.linkedin.com/company/zyvuel/) · [Igor Barreto Esteves, fundador](https://github.com/igordev777)
 
-| Projeto | O que o visitante pode fazer |
-| --- | --- |
-| **Café do Pátio** | Montar um pedido, ajustar quantidades e conferir o total. |
-| **Estúdio Nove** | Escolher um serviço, sugerir um horário e revisar a solicitação. |
+## Dois exemplos no celular
 
-Os dois protótipos usam HTML, CSS e JavaScript com dados fictícios. As mensagens ficam na tela para revisão. Nenhum pedido ou agendamento é enviado.
+| Café do Pátio · Pedido para retirada | Estúdio Nove · Solicitação de horário |
+| :---: | :---: |
+| <img src="https://raw.githubusercontent.com/Zyvuel/.github/main/profile/Cafeteria.gif" width="285" alt="Cliente adiciona um cappuccino e um pão de queijo e revisa o pedido de R$ 19,00."> | <img src="https://raw.githubusercontent.com/Zyvuel/.github/main/profile/Barbearia.gif" width="285" alt="Cliente escolhe corte e barba, sugere sexta às 14h30 e revisa a mensagem."> |
+| O cliente ajusta as quantidades e confere o total antes de pedir. | O cliente escolhe o serviço e sugere um horário para a barbearia confirmar. |
 
-[Conheça a Zyvuel no LinkedIn](https://www.linkedin.com/company/zyvuel/)
+São protótipos em HTML, CSS e JavaScript com dados fictícios. As demonstrações terminam na revisão da mensagem, sem enviar pedidos nem reservar horários.
+
+## Como pedir uma prévia
+
+Ao entrar em contato, conte para a gente o nome do negócio, o que você oferece e o que seus clientes mais pedem pelo WhatsApp. Se já tiver um cardápio ou uma lista de serviços, pode incluir o link.
